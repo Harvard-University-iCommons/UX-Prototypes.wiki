@@ -4,7 +4,7 @@
 ## Slide presentation
 April 13 '16 Harvard University ABCD WWW presentation
 ## User Testing directory table of content 
-A few of these templates and documents were shared by the Harvard University User Research Center.
+A few of these templates and documents were shared by the [Harvard University User Research Center](http://projects.iq.harvard.edu/harvardlibraryux).
 ### Learning about and preparing for a user testing study
 - UsabilityBasics.pdf - “3 Steps for Running Informal Usability Tests”, an overview on how to prepare for usability tests, useful to show to colleagues and as a preparation to review the documents below.
 - Preparation - User Testing - Preparing for a user testing session and example of scripts to use when meeting with users
