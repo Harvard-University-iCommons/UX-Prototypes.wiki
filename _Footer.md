@@ -1,0 +1,1 @@
+<p align="center">Copyright &copy; 2016 The President and Fellows of Harvard College | <a href="http://tlt.harvard.edu/">Teaching and Learning Technologies</a></p>
