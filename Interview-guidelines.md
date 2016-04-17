@@ -1,3 +1,4 @@
+Home / Learning about and preparing for a user testing study
 1. **Ask user where you should sit.** When setting up equipment (i.e. voice recorders, prototypes, etc), make sure that you don't interfere with anything in the participant's space.
 1. **Review the interview plan**
     1. Some background about yourself
