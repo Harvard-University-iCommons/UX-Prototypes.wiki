@@ -20,7 +20,7 @@ A few of these templates and documents were shared by the [Harvard University Us
 ### Material for a specific project
 1. Correspondence Templates - Refer to these examples for the introduction, recruitment and follow up of users for the study
 1. Notes - User Testing - Populate this document either during the user testing session, or while reviewing notes and recording. This document will also be used to define the main outcome of the study with multiple users.
-1. Example - Usability Tasks - An example of a list of usability tasks defined from the Task Worksheet
+
 ### Project documentation and review
 - Example - Notes - User Testing - An example of compiled notes to be used for documentation and sharing study outcome
 - Guide - Debrief Session - Recommendations for reviewing and presenting the outcome of the study to colleagues and stakeholders
