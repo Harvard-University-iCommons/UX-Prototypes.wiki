@@ -19,7 +19,7 @@ A few of these templates and documents were shared by the [Harvard University Us
 
 ### Material for a specific project
 1. Correspondence Templates - Refer to these examples for the introduction, recruitment and follow up of users for the study
-1. Notes - User Testing - Populate this document either during the user testing session, or while reviewing notes and recording. This document will also be used to define the main outcome of the study with multiple users.
+1. Notes - User Testing Session - Populate this document either during the user testing session, or while reviewing notes and recording. This document will also be used to define the main outcome of the study with multiple users.
 
 ### Project documentation and review
 1. Example - Notes - User Testing - An example of compiled notes to be used for documentation and sharing study outcome
