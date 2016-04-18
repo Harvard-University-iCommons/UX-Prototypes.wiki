@@ -8,7 +8,7 @@ A few of these templates and documents were shared by the [Harvard University Us
 ### Learning about and preparing for a user testing study
 1. UsabilityBasics.pdf - “3 Steps for Running Informal Usability Tests”, an overview on how to prepare for usability tests, useful to show to colleagues and as a preparation to review the documents below.
 1. Preparation - User Testing - Preparing for a user testing session and example of scripts to use when meeting with users
-1. Interview guidelines - General guidelines on how to best communicate with a user
+1. [Interview guidelines](A2.-Interview-Guidelines) - General guidelines on how to best communicate with a user
 1. Correspondence Templates - Refer to these examples when drafting emails to introduce the user testing session(s), arrange a schedule and follow up after the session
 1. Testing Thursday Playbook - Example schedule for recurrent weekly user testing
 
